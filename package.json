@@ -1,0 +1,42 @@
+{
+  "name": "github-scraping-client",
+  "version": "1.0.0",
+  "description": "Query repository metadata and stats via public web scraper interface, bypassing standard rate limits.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "utility",
+    "github-scraping-client",
+    "github",
+    "scraping",
+    "stars",
+    "crawler",
+    "no-token"
+  ],
+  "author": "Antigravity Factory Manager",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeHalogen/github-scraping-client.git"
+  },
+  "homepage": "https://github.com/MeHalogen/github-scraping-client#readme"
+}
